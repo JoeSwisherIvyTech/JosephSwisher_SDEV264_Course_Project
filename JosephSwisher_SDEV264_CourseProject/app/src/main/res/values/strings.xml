@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">JosephSwisher_SDEV264_CourseProject</string>
+    <string name="back_button">Back</string>
+    <string name="infinite_mode">Infinite Mode</string>
+    <string name="daily_mode">Daily Mode</string>
+    <string name="preferences">Preferences</string>
+    <string name="help">Help</string>
+    <string name="start_screen">Start Screen</string>
+    <string name="new_board">New Board</string>
+    <string name="retry">Retry</string>
+
+    <string name="yellow_theme">Yellow and Black</string>
+    <string name="blue_theme">Blue and Black</string>
+    <string name="purple_theme">Purple and Black</string>
+    <string name="gameboy_theme">Gameboy Green</string>
+</resources>
